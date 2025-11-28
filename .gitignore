@@ -1,7 +1,23 @@
 # Ignore everything
 *
 
-# Except these files
+# Except these files and directories
 !.gitignore
-!fix-encoding.py
+!.github/
+!.github/**
 !README.md
+!LICENSE
+!pyproject.toml
+!fix-encoding.py
+!src/
+!src/**
+!tests/
+!tests/**
+
+# But ignore Python cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
